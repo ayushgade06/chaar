@@ -1,0 +1,17 @@
+{
+ "image": "batch_11__000012.jpg",
+ "width": 292,
+ "height": 640,
+ "detections": [
+  {
+   "label": "cardboard",
+   "confidence": 0.42664,
+   "bbox": [
+    0.86262,
+    0.79541,
+    0.13738,
+    0.10077
+   ]
+  }
+ ]
+}

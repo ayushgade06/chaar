@@ -1,0 +1,17 @@
+{
+ "image": "batch_11__000017.jpg",
+ "width": 292,
+ "height": 640,
+ "detections": [
+  {
+   "label": "multilayer_wrapper",
+   "confidence": 0.40472,
+   "bbox": [
+    0.26958,
+    0.11762,
+    0.5566,
+    0.6303
+   ]
+  }
+ ]
+}

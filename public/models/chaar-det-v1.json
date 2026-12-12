@@ -1,0 +1,40 @@
+{
+ "id": "chaar-det-v1",
+ "classes": [
+  "pet_bottle",
+  "glass_bottle",
+  "metal_can",
+  "cardboard",
+  "tetra_pak",
+  "paper_newspaper",
+  "plastic_carry_bag",
+  "multilayer_wrapper",
+  "thermocol",
+  "plastic_container",
+  "paper_cup",
+  "soiled_tissue"
+ ],
+ "imgsz": 640,
+ "tau_lo": 0.1,
+ "tau_hi": 0.86,
+ "metrics": {
+  "mAP50": 0.1714,
+  "mAP50_95": 0.1282,
+  "per_class_AP50": {
+   "pet_bottle": 0.4866,
+   "glass_bottle": 0.272,
+   "metal_can": 0.211,
+   "cardboard": 0.1165,
+   "tetra_pak": 0.0252,
+   "paper_newspaper": 0.0756,
+   "plastic_carry_bag": 0.1393,
+   "multilayer_wrapper": 0.2257,
+   "thermocol": 0.2208,
+   "plastic_container": 0.0921,
+   "paper_cup": 0.1538,
+   "soiled_tissue": 0.0381
+  }
+ },
+ "dataset": "TACO (CC BY 4.0) remapped",
+ "trained_at": "2026-12-12T07:30:00.199053+00:00"
+}

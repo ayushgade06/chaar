@@ -1,0 +1,56 @@
+{
+ "split": "test",
+ "mAP50": 0.1714,
+ "mAP50_95": 0.1282,
+ "precision": 0.21,
+ "recall": 0.2203,
+ "per_class_AP50": {
+  "pet_bottle": 0.4866,
+  "glass_bottle": 0.272,
+  "metal_can": 0.211,
+  "cardboard": 0.1165,
+  "tetra_pak": 0.0252,
+  "paper_newspaper": 0.0756,
+  "plastic_carry_bag": 0.1393,
+  "multilayer_wrapper": 0.2257,
+  "thermocol": 0.2208,
+  "plastic_container": 0.0921,
+  "paper_cup": 0.1538,
+  "soiled_tissue": 0.0381
+ },
+ "per_class_AP50_95": {
+  "pet_bottle": 0.3735,
+  "glass_bottle": 0.1698,
+  "metal_can": 0.1652,
+  "cardboard": 0.0846,
+  "tetra_pak": 0.0224,
+  "paper_newspaper": 0.0659,
+  "plastic_carry_bag": 0.1032,
+  "multilayer_wrapper": 0.1571,
+  "thermocol": 0.1786,
+  "plastic_container": 0.0691,
+  "paper_cup": 0.116,
+  "soiled_tissue": 0.0328
+ },
+ "latency_cpu": {
+  "p50_ms": 41.6,
+  "p95_ms": 479.2,
+  "n": 100,
+  "threads": 0,
+  "machine": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (12 logical cores), Windows-11-10.0.26300-SP0, onnxruntime 1.32.0"
+ },
+ "calibration": {
+  "val_gt": 407,
+  "tau_lo": 0.1,
+  "tau_lo_rule": "fallback 0.10 (recall-loss target unreachable)",
+  "tau_hi": 0.86,
+  "tau_hi_row": {
+   "tau": 0.86,
+   "accepted": 20,
+   "precision": 0.9,
+   "recall": 0.044226044226044224,
+   "recall_lost": 0.5331695331695332
+  },
+  "precision_target_met": false
+ }
+}

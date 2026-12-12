@@ -1,0 +1,27 @@
+{
+ "image": "batch_11__000008.jpg",
+ "width": 292,
+ "height": 640,
+ "detections": [
+  {
+   "label": "plastic_carry_bag",
+   "confidence": 0.61815,
+   "bbox": [
+    0.0,
+    0.0,
+    0.74316,
+    0.59174
+   ]
+  },
+  {
+   "label": "pet_bottle",
+   "confidence": 0.53931,
+   "bbox": [
+    0.0,
+    0.0,
+    0.74604,
+    0.58394
+   ]
+  }
+ ]
+}

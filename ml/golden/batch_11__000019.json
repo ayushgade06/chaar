@@ -1,0 +1,17 @@
+{
+ "image": "batch_11__000019.jpg",
+ "width": 640,
+ "height": 427,
+ "detections": [
+  {
+   "label": "metal_can",
+   "confidence": 0.68299,
+   "bbox": [
+    0.44603,
+    0.44044,
+    0.07964,
+    0.07692
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* Chaar — "civic bold": public-infrastructure signage, four stream colours as the brand. */
+@theme {
+  --color-paper: #f7f5ef;
+  --color-paper-2: #efece3;
+  --color-paper-3: #e5e1d5;
+  --color-ink: #14161a;
+  --color-ink-2: #4a4e57;
+  --color-ink-3: #7b7f87;
+  --color-line: #dcd8cc;
+  --color-wet: #2e9e5b;
+  --color-wet-soft: #e3f2e8;
+  --color-dry: #2f6fdb;
+  --color-dry-soft: #e4ecfb;
+  --color-sanitary: #d64545;
+  --color-sanitary-soft: #f9e3e1;
+  --color-special: #f2c230;
+  --color-special-soft: #fbf0c9;
+  --color-ok: #2e9e5b;
+  --color-warn: #b7791f;
+
+  --font-sans: var(--font-inter), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-archivo), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
+  --font-deva: var(--font-noto-deva);
+
+  --radius-card: 10px;
+  --shadow-card: 0 1px 0 rgb(20 22 26 / 0.04), 0 1px 2px rgb(20 22 26 / 0.06);
+  --shadow-lift: 0 1px 0 rgb(20 22 26 / 0.04), 0 8px 24px -8px rgb(20 22 26 / 0.18);
+
+  --animate-pulse-once: pulse-once 900ms ease-out 1;
+  @keyframes pulse-once {
+    0% { box-shadow: 0 0 0 0 rgb(214 69 69 / 0.55); }
+    100% { box-shadow: 0 0 0 14px rgb(214 69 69 / 0); }
+  }
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  text-rendering: optimizeLegibility;
+}
+
+:lang(hi),
+:lang(mr) {
+  font-family: var(--font-deva), var(--font-inter), sans-serif;
+  line-height: 1.55;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hazard stripe for the special-care stream (colour is never the only signal). */
+.hazard {
+  background-image: repeating-linear-gradient(-45deg, var(--color-special) 0 8px, var(--color-ink) 8px 16px);
+}
+.hazard-soft {
+  background-image: repeating-linear-gradient(-45deg, rgb(242 194 48 / 0.22) 0 6px, transparent 6px 12px);
+}
+
+/* Paper grain — very subtle, keeps large flat areas from feeling digital. */
+.grain {
+  background-image: radial-gradient(rgb(20 22 26 / 0.035) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--color-dry);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media print {
+  html, body { background: white; }
+  .no-print { display: none !important; }
+  @page { size: A4; margin: 14mm 12mm; }
+}

@@ -1,0 +1,27 @@
+{
+ "image": "batch_11__000014.jpg",
+ "width": 292,
+ "height": 640,
+ "detections": [
+  {
+   "label": "multilayer_wrapper",
+   "confidence": 0.63031,
+   "bbox": [
+    0.14055,
+    0.43524,
+    0.60515,
+    0.1907
+   ]
+  },
+  {
+   "label": "cardboard",
+   "confidence": 0.58038,
+   "bbox": [
+    0.58285,
+    0.51477,
+    0.32177,
+    0.19116
+   ]
+  }
+ ]
+}

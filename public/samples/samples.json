@@ -1,0 +1,32 @@
+[
+ {
+  "file": "sample-1.jpg",
+  "declaredStream": "dry",
+  "credit": "TACO dataset (batch_6/000057), https://img.tacodataset.org/img/32912110127.jpg, CC BY 4.0"
+ },
+ {
+  "file": "sample-2.jpg",
+  "declaredStream": "dry",
+  "credit": "TACO dataset (batch_6/000056), https://img.tacodataset.org/img/47066783694.jpg, CC BY 4.0"
+ },
+ {
+  "file": "sample-3.jpg",
+  "declaredStream": "dry",
+  "credit": "TACO dataset (batch_6/000017), https://img.tacodataset.org/img/46939990835.jpg, CC BY 4.0"
+ },
+ {
+  "file": "sample-4.jpg",
+  "declaredStream": "dry",
+  "credit": "TACO dataset (batch_11/000028), https://olm-s3.s3.eu-west-1.amazonaws.com/2019/06/16/vXcPh4gtkCHObNszSnsFlyf1gqpHnnIk1yhRxtA3.jpeg, CC BY 4.0"
+ },
+ {
+  "file": "sample-5.jpg",
+  "declaredStream": "dry",
+  "credit": "TACO dataset (batch_15/000076), https://olm-s3.s3.eu-west-1.amazonaws.com/2018/11/13/4Vx1szOnZyU5mU2MF39N2bb4qzNUJvQFjIYiZ64I.jpeg, CC BY 4.0"
+ },
+ {
+  "file": "sample-6.jpg",
+  "declaredStream": "dry",
+  "credit": "TACO dataset (batch_11/000003), https://img.tacodataset.org/img/48694037636.jpg, CC BY 4.0"
+ }
+]

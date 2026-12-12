@@ -1,0 +1,37 @@
+{
+ "image": "batch_11__000001.jpg",
+ "width": 292,
+ "height": 640,
+ "detections": [
+  {
+   "label": "cardboard",
+   "confidence": 0.56439,
+   "bbox": [
+    0.43521,
+    0.448,
+    0.22407,
+    0.09653
+   ]
+  },
+  {
+   "label": "paper_cup",
+   "confidence": 0.28432,
+   "bbox": [
+    0.4355,
+    0.44741,
+    0.21677,
+    0.09663
+   ]
+  },
+  {
+   "label": "thermocol",
+   "confidence": 0.25952,
+   "bbox": [
+    0.43042,
+    0.44495,
+    0.22598,
+    0.10513
+   ]
+  }
+ ]
+}

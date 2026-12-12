@@ -1,0 +1,14 @@
+class_id,class,train,val,test,total
+0,pet_bottle,171,65,99,335
+1,glass_bottle,83,14,13,110
+2,metal_can,158,69,36,263
+3,cardboard,113,35,53,201
+4,tetra_pak,18,19,8,45
+5,paper_newspaper,90,20,23,133
+6,plastic_carry_bag,390,67,89,546
+7,multilayer_wrapper,209,31,59,299
+8,thermocol,62,29,49,140
+9,plastic_container,173,33,34,240
+10,paper_cup,34,18,15,67
+11,soiled_tissue,29,7,6,42
+,images,990,228,282,1500
