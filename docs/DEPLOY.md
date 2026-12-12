@@ -1,6 +1,6 @@
 # Deployment (Vercel + Neon)
 
-The production deployment runs on **Vercel** (Node runtime, Fluid Compute) with **Neon Postgres**.
+The production deployment (https://chaar-tau.vercel.app) runs on **Vercel** (Node runtime, Fluid Compute) with **Neon Postgres**.
 
 ## 1. Database
 1. Create a Neon project and copy the **pooled** connection string.

@@ -17,3 +17,8 @@ database in `.env.local`. Scans land in the demo society, whose data is always r
 
 Live checks done by hand: a sample photo through `/api/scans` with the real Claude verifier (vlmStatus ok, about 8 s), the
 verifier ablation in `ml/VLM_EVAL.md`, and sign-in brute-force throttling (429 after 10 attempts).
+
+Production check (2026-12-12, https://chaar-tau.vercel.app): `/api/health` reports db ok and verifier live. All pages return 200, and the model, WASM
+runtime, service worker and manifest are served. Manager sign-in → dashboard and report render with data. A collector scan through the live
+Claude verifier returned 201 in 8.3 s. The household card and its photo load. The sandbox works. The purge schedule route returns 401 without the
+secret and runs with it. In Chrome, "Try it" ran the detector on WebGPU (13.6 s cold, 215 ms warm), then the AI check (8–9 s, about 5k tokens).

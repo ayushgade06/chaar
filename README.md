@@ -9,6 +9,8 @@ Marathi, Hindi or English, and the society gets a compliance dashboard and a mon
 
 Built for **Arbiter Hacks V1, Theme track "Rethinking Waste"**.
 
+**Live: https://chaar-tau.vercel.app** · try a sample at [/#try](https://chaar-tau.vercel.app/#try) · society dashboard at [/manage](https://chaar-tau.vercel.app/manage) (demo passcode `demo1234`) · collector app at [/collect](https://chaar-tau.vercel.app/collect) on a phone (Sunita (demo), PIN `1234`).
+
 > **Status, honestly.** Chaar is working software, not a proven intervention. It has **not** been piloted in a real society.
 > The dashboard you can open is a **synthetic demo society**, clearly labelled. The on-device detector is trained on public
 > litter photos (TACO) and is weak (test mAP50 0.17). The Claude verifier does most of the work. See [Limitations](#limitations).
@@ -54,7 +56,7 @@ From `ml/EVAL.md` and `ml/VLM_EVAL.md` (both reproducible with the scripts they 
 | Detector + Claude verifier | **84.0 %** | **70.0 %** |
 
 20 held-out TACO test images. Verifier: 20/20 calls ok, p50 4.4 s, about 2.6k input and 0.5k output tokens per image.
-Detector: 9.9 MB ONNX, CPU p50 42 ms. Small sample, wrong domain (outdoor litter, not Indian household bags): a smoke test, not a benchmark.
+Detector: 9.9 MB ONNX, CPU p50 42 ms; in Chrome on WebGPU about 215 ms per photo once warm (the first run takes about 14 s for WebGPU warm-up). Small sample, wrong domain (outdoor litter, not Indian household bags): a smoke test, not a benchmark.
 
 ## Run it locally
 
