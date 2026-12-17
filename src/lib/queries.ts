@@ -132,7 +132,7 @@ export async function impactStats() {
   const rows = await q<{ synthetic: boolean; scans: number; households: number; societies: number; segregated: number; special: number; vlm_ok: number; vlm_in: number; vlm_out: number; vlm_n: number }>(sql`
     select (sc.is_synthetic or so.is_demo) as synthetic, count(*)::int as scans, count(distinct sc.household_id)::int as households,
            count(distinct h.society_id)::int as societies, count(*) filter (where sc.segregated)::int as segregated,
-           (select count(*)::int from detections d join scans s2 on s2.id = d.scan_id join households h2 on h2.id = s2.household_id join societies so2 on so2.id = h2.society_id where (s2.is_synthetic or so2.is_demo) = (sc.is_synthetic or so.is_demo) and d.stream = 'special_care' and s2.declared_stream <> 'special_care' and not d.superseded) as special,
+           coalesce(sum((select count(*) from detections d where d.scan_id = sc.id and d.stream = 'special_care' and sc.declared_stream <> 'special_care' and not d.superseded)), 0)::int as special,
            count(*) filter (where sc.vlm_status = 'ok')::int as vlm_ok,
            coalesce(sum(sc.vlm_input_tokens),0)::int as vlm_in, coalesce(sum(sc.vlm_output_tokens),0)::int as vlm_out,
            count(sc.vlm_input_tokens)::int as vlm_n
